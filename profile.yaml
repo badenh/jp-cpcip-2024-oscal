@@ -1,0 +1,21 @@
+---
+profile:
+  merge:
+    as-is: true
+  metadata:
+    remarks: The source policy does not define discrete baselines. This profile selects all policy items from the catalog. Stakeholder-scoped profiles (Section V) are planned as follow-on artifacts.
+    title: Japan CPCIP 2024 — Full Baseline Profile
+    last-modified: 2026-12-08T07:06:55Z
+    oscal-version: 1.1.2
+    version: 2024-03-08
+  imports:
+  - include-all: {}
+    href: ./catalog.json
+  uuid: ad37d710-fd9f-4732-ab29-e6e26a629005
+  back-matter:
+    resources:
+    - rlinks:
+      - href: ./catalog.json
+        media-type: application/oscal.catalog+json
+      title: Companion catalog
+      uuid: 33333333-3333-4333-8333-333333333333
